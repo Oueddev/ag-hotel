@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AG Hôtel — Ouagadougou, 1200 Logements</title>
+<meta name="description" content="AG Hôtel, Ouagadougou : chambres climatisées, restaurant, bar et salle de réception à 1200 Logements. Réservation directe par WhatsApp, sans commission.">
+<meta name="theme-color" content="#F6F1E8">
+<meta property="og:title" content="AG Hôtel — Ouagadougou">
+<meta property="og:description" content="Chambres climatisées, restaurant et bar à 1200 Logements. Réservation directe par WhatsApp.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232233E6'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' font-family='Arial' font-size='30' font-weight='bold' fill='%23F6F1E8'%3EAG%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#F6F1E8; --ink:#14100D; --blue:#2233E6; --coral:#FF5A36;
+  --sand:#E9DCC6; --line:rgba(20,16,13,.14); --muted:rgba(20,16,13,.62);
+  --max:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;line-height:.94;letter-spacing:-.03em;margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+.label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.mono{font-variant-numeric:tabular-nums}
+
+/* header */
+header{position:sticky;top:0;z-index:60;background:rgba(246,241,232,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.02em;font-size:19px}
+.brand i{width:9px;height:9px;background:var(--coral);border-radius:50%;display:block}
+nav{display:flex;gap:26px}
+nav a{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted);padding:6px 0;border-bottom:1.5px solid transparent}
+nav a:hover{color:var(--ink);border-color:var(--coral)}
+.hd .cta{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:999px;font-weight:600;font-size:14.5px;border:1.5px solid var(--ink);transition:.22s;white-space:nowrap}
+.btn.blue{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.blue:hover{background:var(--ink);border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--paper)}
+.btn.coral{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn.coral:hover{filter:brightness(.92)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(26px,5vw,60px) 0 clamp(20px,4vw,40px)}
+.hero .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(24px,4vw,56px);align-items:end}
+.ghost{position:absolute;right:-2vw;top:-4vw;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(180px,30vw,420px);line-height:.75;color:transparent;-webkit-text-stroke:1.2px rgba(34,51,230,.22);pointer-events:none;user-select:none}
+.kicker{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.kicker span{width:38px;height:1.5px;background:var(--coral);display:block}
+h1{font-size:clamp(46px,6.4vw,92px);letter-spacing:-.045em}
+h1 em{font-style:normal;color:var(--blue)}
+.hero p.lead{max-width:44ch;margin:24px 0 30px;font-size:clamp(16px,1.6vw,19px);color:rgba(20,16,13,.78)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.rating{display:flex;align-items:center;gap:10px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line);max-width:420px}
+.rating b{font-family:"Bricolage Grotesque",sans-serif;font-size:32px;line-height:1}
+.stars{color:var(--coral);letter-spacing:2px;font-size:13px}
+.rating small{display:block;color:var(--muted);font-size:12.5px}
+.hero-img{position:relative;border-radius:6px 6px 6px 120px;overflow:hidden;aspect-ratio:4/3.4;box-shadow:0 30px 60px -30px rgba(20,16,13,.45)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.sticker{position:absolute;left:-18px;bottom:26px;background:var(--coral);color:#fff;padding:14px 18px;border-radius:999px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;transform:rotate(-6deg);box-shadow:0 12px 24px -12px rgba(0,0,0,.5)}
+
+/* marquee */
+.marq{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);background:var(--ink);color:var(--paper);overflow:hidden;margin-top:clamp(28px,4vw,48px)}
+.marq div{display:flex;gap:0;white-space:nowrap;animation:slide 26s linear infinite;padding:14px 0}
+.marq span{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:15px;letter-spacing:.06em;padding:0 26px;display:flex;align-items:center;gap:26px}
+.marq span::after{content:"";width:6px;height:6px;background:var(--coral);border-radius:50%;display:block}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* booking */
+.book{margin-top:clamp(34px,5vw,64px)}
+.book-card{border:1.5px solid var(--ink);border-radius:22px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:repeat(4,1fr) auto;gap:18px;align-items:end;background:#fff}
+.field{display:flex;flex-direction:column;gap:7px}
+.field label{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.field input,.field select{font:inherit;font-size:15.5px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);width:100%}
+.field input:focus,.field select:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:transparent}
+.book-card .btn{height:46px}
+.hint{grid-column:1/-1;font-size:12.5px;color:var(--muted);margin:0}
+
+/* sections */
+section{padding:clamp(56px,8vw,110px) 0}
+.shead{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.shead h2{font-size:clamp(34px,4.6vw,62px)}
+.shead p{max-width:38ch;color:rgba(20,16,13,.72);margin:0;font-size:15.5px}
+
+/* rooms */
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,30px)}
+.room{border-top:1.5px solid var(--ink);padding-top:18px}
+.room .shot{position:relative;overflow:hidden;border-radius:4px;aspect-ratio:4/4.4;margin-bottom:16px}
+.room .shot img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.room:hover .shot img{transform:scale(1.05)}
+.room .num{position:absolute;top:10px;left:12px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:15px;background:var(--paper);padding:3px 9px;border-radius:999px}
+.room h3{font-size:26px;margin-bottom:8px;letter-spacing:-.02em}
+.room ul{list-style:none;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px}
+.room li{font-size:11.5px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.room .price{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;font-size:13.5px}
+.room .price b{font-family:"Bricolage Grotesque",sans-serif;font-size:17px}
+.room .price a{color:var(--blue);font-weight:600;border-bottom:1.5px solid var(--blue)}
+
+/* table */
+.table-sec{background:var(--sand);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,72px);align-items:center}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:14px}
+.collage img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.collage .a{grid-column:1/2;aspect-ratio:1/1.1}
+.collage .b{grid-column:2/3;aspect-ratio:1/1.1;margin-top:34px}
+.collage .c{grid-column:1/-1;aspect-ratio:16/8}
+.split h2{font-size:clamp(32px,4.2vw,56px);margin-bottom:20px}
+.split p{color:rgba(20,16,13,.78);margin:0 0 16px}
+.list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.list li{display:flex;gap:12px;font-size:15px;align-items:baseline}
+.list li::before{content:"";width:7px;height:7px;background:var(--coral);border-radius:50%;flex:none;transform:translateY(-1px)}
+
+/* gallery */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{font-size:12.5px;padding:8px 15px;border-radius:999px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-family:inherit;color:var(--muted);transition:.2s}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.gal{columns:3;column-gap:14px}
+.gal figure{margin:0 0 14px;break-inside:avoid;cursor:zoom-in;position:relative;overflow:hidden;border-radius:4px}
+.gal img{width:100%;transition:transform .7s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(20,16,13,.72);color:#fff;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px;opacity:0;transition:.25s}
+.gal figure:hover figcaption{opacity:1}
+
+/* events */
+.events{background:var(--ink);color:var(--paper)}
+.events .split h2{color:var(--paper)}
+.events p{color:rgba(246,241,232,.78)}
+.events .label{color:rgba(246,241,232,.6)}
+.events .list li::before{background:var(--coral)}
+.events .btn.line{border-color:var(--paper);color:var(--paper)}
+.events .btn.line:hover{background:var(--paper);color:var(--ink)}
+.events .collage img{border-radius:4px}
+
+/* reviews */
+.rev{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(26px,5vw,64px);align-items:center}
+.big{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(80px,12vw,150px);line-height:.8;letter-spacing:-.05em;color:var(--blue)}
+.rev .sub{font-size:14px;color:var(--muted);margin-top:12px}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:44px 1fr 42px;gap:12px;align-items:center;font-size:12.5px;color:var(--muted)}
+.bar .t{height:8px;background:rgba(20,16,13,.1);border-radius:999px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--blue);border-radius:999px}
+
+/* info */
+.info{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,64px)}
+.info h2{font-size:clamp(30px,3.8vw,50px);margin-bottom:22px}
+.kv{display:grid;gap:0;margin:0}
+.kv div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kv dt{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.kv dd{margin:0}
+.kv a{color:var(--blue);font-weight:600}
+.map{width:100%;height:100%;min-height:340px;border:0;border-radius:6px;filter:grayscale(.35) contrast(1.05)}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:clamp(18px,2vw,22px);letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--coral);font-size:24px;line-height:1;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:12px 0 0;color:rgba(20,16,13,.75);max-width:70ch;font-size:15.5px}
+
+/* footer */
+footer{background:var(--ink);color:var(--paper);padding:clamp(40px,6vw,72px) 0 90px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:38px}
+footer h4{font-family:"Bricolage Grotesque",sans-serif;font-size:22px;margin:0 0 10px;letter-spacing:-.02em}
+footer p,footer a{color:rgba(246,241,232,.72);font-size:14px;margin:0 0 8px}
+footer a:hover{color:var(--coral)}
+footer .note{border-top:1px solid rgba(246,241,232,.16);padding-top:20px;font-size:11.5px;color:rgba(246,241,232,.45);max-width:80ch}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(12,10,9,.94);z-index:200;display:none;place-items:center;padding:20px}
+.lb[open]{display:grid}
+.lb img{max-width:min(1100px,94vw);max-height:86vh;object-fit:contain;border-radius:4px}
+.lb button{position:absolute;top:18px;right:20px;background:none;border:1.5px solid rgba(246,241,232,.5);color:var(--paper);width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%);border:none;background:rgba(246,241,232,.14);color:#fff;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer;top:50%}
+.lb .prev{left:14px}.lb .next{right:14px}
+
+/* mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,241,232,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);z-index:70}
+.mbar a{flex:1;justify-content:center}
+.mbar .btn{padding:13px 10px;font-size:14px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  .marq div{animation:none}
+  html{scroll-behavior:auto}
+}
+
+@media (max-width:1000px){
+  nav{display:none}
+  .hero .grid,.split,.rev,.info{grid-template-columns:1fr}
+  .hero-img{aspect-ratio:4/3;border-radius:4px 4px 4px 70px}
+  .ghost{display:none}
+  .rooms{grid-template-columns:1fr;gap:30px}
+  .room .shot{aspect-ratio:16/11}
+  .book-card{grid-template-columns:1fr 1fr}
+  .book-card .btn{grid-column:1/-1;justify-content:center}
+  .gal{columns:2}
+  .collage .b{margin-top:0}
+  footer .cols{grid-template-columns:1fr}
+  .mbar{display:flex}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .hd{height:60px}
+  .hd .btn{padding:10px 14px;font-size:13px}
+  .brand{font-size:16px}
+  .gal{columns:2;column-gap:10px}
+  .gal figure{margin-bottom:10px}
+  .kv div{grid-template-columns:1fr;gap:2px}
+  .sticker{left:auto;right:12px;bottom:12px;font-size:10.5px;padding:10px 14px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top"><i></i> AG HÔTEL</a>
+    <nav>
+      <a href="#chambres">Chambres</a>
+      <a href="#table">La table</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#evenements">Événements</a>
+      <a href="#infos">Accès</a>
+    </nav>
+    <div class="cta">
+      <a class="btn blue" href="https://wa.me/22657893442?text=Bonjour%20AG%20H%C3%B4tel%2C%20je%20souhaite%20conna%C3%AEtre%20vos%20disponibilit%C3%A9s." target="_blank" rel="noopener">Réserver</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <span class="ghost" aria-hidden="true">AG</span>
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <div class="kicker"><span></span><span class="label">1200 Logements · Ouagadougou</span></div>
+          <h1>Dormir au calme,<br>à quatre kilomètres<br><em>du centre.</em></h1>
+          <p class="lead">Chambres climatisées, restaurant et bar sur place, parking et Wi-Fi gratuits. On réserve directement, sans plateforme et sans commission.</p>
+          <div class="actions">
+            <a class="btn coral" href="#reserver">Vérifier une disponibilité</a>
+            <a class="btn line" href="#chambres">Voir les chambres</a>
+          </div>
+          <div class="rating">
+            <b>4,5</b>
+            <div>
+              <div class="stars" aria-hidden="true">★★★★★</div>
+              <small>307 avis Google · 222 notes de 5 étoiles</small>
+            </div>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="img/hero.jpg" alt="Salon de l'AG Hôtel, fauteuils bleus face à la terrasse" width="1800" height="1200" fetchpriority="high">
+          <span class="sticker">Ouvert toute l'année</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marq" aria-hidden="true">
+    <div>
+      <span>Wi-Fi gratuit</span><span>Parking privé</span><span>Restaurant</span><span>Bar</span><span>Climatisation</span><span>Salle de réception</span><span>Petit-déjeuner</span>
+      <span>Wi-Fi gratuit</span><span>Parking privé</span><span>Restaurant</span><span>Bar</span><span>Climatisation</span><span>Salle de réception</span><span>Petit-déjeuner</span>
+    </div>
+  </div>
+
+  <div class="wrap book" id="reserver">
+    <div class="book-card">
+      <div class="field">
+        <label for="in">Arrivée</label>
+        <input type="date" id="in">
+      </div>
+      <div class="field">
+        <label for="out">Départ</label>
+        <input type="date" id="out">
+      </div>
+      <div class="field">
+        <label for="pax">Personnes</label>
+        <select id="pax">
+          <option value="1">1 personne</option>
+          <option value="2" selected>2 personnes</option>
+          <option value="3">3 personnes</option>
+          <option value="4">4 personnes</option>
+          <option value="5">5 personnes ou plus</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="type">Chambre</label>
+        <select id="type">
+          <option>Double</option>
+          <option>Twin, deux lits</option>
+          <option>Avec balcon</option>
+          <option>Peu importe</option>
+        </select>
+      </div>
+      <button class="btn blue" id="go">Demander</button>
+      <p class="hint" id="hint">Le message part sur WhatsApp, déjà rédigé. Réponse de la réception pendant les heures d'ouverture.</p>
+    </div>
+  </div>
+
+  <section id="chambres">
+    <div class="wrap">
+      <div class="shead">
+        <div>
+          <p class="label" style="margin:0 0 14px">01 — Les chambres</p>
+          <h2>Trois façons<br>de se poser.</h2>
+        </div>
+        <p>Toutes climatisées, avec télévision et Wi-Fi. Les tarifs se confirment à la réservation, selon la saison et la durée du séjour.</p>
+      </div>
+
+      <div class="rooms">
+        <article class="room rv">
+          <div class="shot"><span class="num">01</span><img src="img/chambre-double.jpg" alt="Chambre double, lit queen et coussins orange" loading="lazy"></div>
+          <h3>Double</h3>
+          <ul><li>Lit double</li><li>Climatisation</li><li>Télévision</li></ul>
+          <div class="price"><span>Tarif sur demande</span><a href="https://wa.me/22657893442?text=Bonjour%2C%20je%20voudrais%20le%20tarif%20de%20la%20chambre%20double." target="_blank" rel="noopener">Demander</a></div>
+        </article>
+
+        <article class="room rv">
+          <div class="shot"><span class="num">02</span><img src="img/chambre-twin.jpg" alt="Chambre twin avec deux lits séparés" loading="lazy"></div>
+          <h3>Twin</h3>
+          <ul><li>Deux lits</li><li>Climatisation</li><li>Idéale à deux</li></ul>
+          <div class="price"><span>Tarif sur demande</span><a href="https://wa.me/22657893442?text=Bonjour%2C%20je%20voudrais%20le%20tarif%20de%20la%20chambre%20%C3%A0%20deux%20lits." target="_blank" rel="noopener">Demander</a></div>
+        </article>
+
+        <article class="room rv">
+          <div class="shot"><span class="num">03</span><img src="img/chambre-balcon.jpg" alt="Chambre avec accès extérieur et lumière de fin de journée" loading="lazy"></div>
+          <h3>Avec balcon</h3>
+          <ul><li>Accès extérieur</li><li>Climatisation</li><li>Vue dégagée</li></ul>
+          <div class="price"><span>Tarif sur demande</span><a href="https://wa.me/22657893442?text=Bonjour%2C%20je%20voudrais%20le%20tarif%20de%20la%20chambre%20avec%20balcon." target="_blank" rel="noopener">Demander</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="table-sec" id="table">
+    <div class="wrap split">
+      <div class="collage rv">
+        <img class="a" src="img/petit-dejeuner.jpg" alt="Plateau de petit-déjeuner servi en chambre" loading="lazy">
+        <img class="b" src="img/plat.jpg" alt="Plat chaud servi au restaurant" loading="lazy">
+        <img class="c" src="img/cocktails.jpg" alt="Cocktails préparés au bar de l'hôtel" loading="lazy">
+      </div>
+      <div>
+        <p class="label" style="margin:0 0 14px">02 — La table</p>
+        <h2>On mange ici,<br>et plutôt bien.</h2>
+        <p>Le petit-déjeuner se prend sur place, servi sur plateau : pain frais, œufs, fruits, café. Le restaurant ouvre pour le déjeuner et le dîner, avec une carte courte qui change.</p>
+        <p>Le bar reste le point de rendez-vous de l'hôtel : cocktails maison, bières et vins au verre, à l'intérieur ou sur la terrasse.</p>
+        <ul class="list">
+          <li>Petit-déjeuner servi chaque matin</li>
+          <li>Déjeuner et dîner au restaurant</li>
+          <li>Bar et terrasse</li>
+          <li>Service en chambre</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="galerie">
+    <div class="wrap">
+      <div class="shead">
+        <div>
+          <p class="label" style="margin:0 0 14px">03 — En images</p>
+          <h2>Ce qu'on voit<br>en arrivant.</h2>
+        </div>
+        <p>Photos de l'établissement, prises sur place.</p>
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip" data-f="all" aria-pressed="true">Tout</button>
+        <button class="chip" data-f="chambre" aria-pressed="false">Chambres</button>
+        <button class="chip" data-f="table" aria-pressed="false">Table &amp; bar</button>
+        <button class="chip" data-f="espace" aria-pressed="false">Espaces</button>
+        <button class="chip" data-f="hotel" aria-pressed="false">L'hôtel</button>
+      </div>
+      <div class="gal" id="gal">
+        <figure data-c="chambre"><img src="img/chambre-double.jpg" alt="Chambre double" loading="lazy"><figcaption>Double</figcaption></figure>
+        <figure data-c="espace"><img src="img/salon-rouge.jpg" alt="Salon aux fauteuils rouges" loading="lazy"><figcaption>Salon</figcaption></figure>
+        <figure data-c="table"><img src="img/petit-dejeuner.jpg" alt="Petit-déjeuner" loading="lazy"><figcaption>Petit-déjeuner</figcaption></figure>
+        <figure data-c="chambre"><img src="img/chambre-twin.jpg" alt="Chambre twin" loading="lazy"><figcaption>Twin</figcaption></figure>
+        <figure data-c="table"><img src="img/cocktails.jpg" alt="Cocktails au bar" loading="lazy"><figcaption>Bar</figcaption></figure>
+        <figure data-c="chambre"><img src="img/chambre-motifs.jpg" alt="Chambre, tête de lit graphique" loading="lazy"><figcaption>Double</figcaption></figure>
+        <figure data-c="espace"><img src="img/evenement.jpg" alt="Salle décorée pour une réception" loading="lazy"><figcaption>Réception</figcaption></figure>
+        <figure data-c="table"><img src="img/plat.jpg" alt="Plat du restaurant" loading="lazy"><figcaption>Restaurant</figcaption></figure>
+        <figure data-c="chambre"><img src="img/chambre-jaune.jpg" alt="Chambre aux coussins jaunes" loading="lazy"><figcaption>Double</figcaption></figure>
+        <figure data-c="hotel"><img src="img/entree.jpg" alt="Enseigne et entrée de l'hôtel" loading="lazy"><figcaption>Entrée</figcaption></figure>
+        <figure data-c="espace"><img src="img/luminaires.jpg" alt="Lampes suspendues au-dessus du bar" loading="lazy"><figcaption>Bar</figcaption></figure>
+        <figure data-c="table"><img src="img/table.jpg" alt="Table dressée" loading="lazy"><figcaption>Restaurant</figcaption></figure>
+        <figure data-c="chambre"><img src="img/chambre-balcon.jpg" alt="Chambre avec balcon" loading="lazy"><figcaption>Balcon</figcaption></figure>
+        <figure data-c="hotel"><img src="img/hero.jpg" alt="Salon principal" loading="lazy"><figcaption>Salon</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="events" id="evenements">
+    <div class="wrap split">
+      <div>
+        <p class="label" style="margin:0 0 14px">04 — Événements</p>
+        <h2>Un anniversaire,<br>un séminaire,<br>un baptême.</h2>
+        <p>La salle se monte en réception : décor, son, tables et service. On vous fait un devis fermé, avec le menu et le nombre de couverts, sans supplément caché.</p>
+        <ul class="list">
+          <li>Salle décorée pour réceptions</li>
+          <li>Menu et boissons au forfait</li>
+          <li>Devis sous 24 heures</li>
+        </ul>
+        <p style="margin-top:26px">
+          <a class="btn line" href="https://wa.me/22657893442?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20%C3%A9v%C3%A9nement%20%C3%A0%20l%27AG%20H%C3%B4tel.%20Voici%20la%20date%2C%20le%20nombre%20de%20personnes%20et%20le%20type%20de%20r%C3%A9ception%20%3A" target="_blank" rel="noopener">Demander un devis</a>
+        </p>
+      </div>
+      <div class="collage rv">
+        <img class="c" src="img/evenement.jpg" alt="Salle de réception décorée" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap rev">
+      <div>
+        <b class="big">4,5</b>
+        <div class="stars" aria-hidden="true" style="font-size:18px">★★★★★</div>
+        <div class="sub">307 avis Google, dont 222 notes de cinq étoiles.</div>
+      </div>
+      <div class="bars">
+        <div class="bar"><span>5 ★</span><span class="t"><i style="width:72%"></i></span><span>222</span></div>
+        <div class="bar"><span>4 ★</span><span class="t"><i style="width:13%"></i></span><span>41</span></div>
+        <div class="bar"><span>3 ★</span><span class="t"><i style="width:9%"></i></span><span>29</span></div>
+        <div class="bar"><span>2 ★</span><span class="t"><i style="width:3%"></i></span><span>10</span></div>
+        <div class="bar"><span>1 ★</span><span class="t"><i style="width:2%"></i></span><span>5</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="infos" style="padding-top:0">
+    <div class="wrap info">
+      <div>
+        <p class="label" style="margin:0 0 14px">05 — Accès</p>
+        <h2>Nous trouver.</h2>
+        <dl class="kv">
+          <div><dt>Adresse</dt><dd>Rue 822 Tiefo Amoro, Porte 576<br>1200 Logements, Ouagadougou</dd></div>
+          <div><dt>Téléphone</dt><dd><a href="tel:+22657893442">+226 57 89 34 42</a></dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/22657893442" target="_blank" rel="noopener">Écrire à la réception</a></dd></div>
+          <div><dt>Repères</dt><dd>À 3,8 km du centre-ville, quartier résidentiel</dd></div>
+          <div><dt>Services</dt><dd>Wi-Fi et parking gratuits, restaurant, bar</dd></div>
+        </dl>
+      </div>
+      <div>
+        <iframe class="map" src="https://www.google.com/maps?q=AG%20HOTEL%2C%20Rue%20822%20Tiefo%20Amoro%2C%201200%20Logements%2C%20Ouagadougou&output=embed" title="Carte de l'AG Hôtel" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="shead">
+        <div>
+          <p class="label" style="margin:0 0 14px">06 — Questions</p>
+          <h2>Avant de venir.</h2>
+        </div>
+      </div>
+      <details open>
+        <summary>Comment réserver une chambre ?</summary>
+        <p>Directement par WhatsApp ou par téléphone. Vous donnez vos dates et le nombre de personnes, la réception confirme la disponibilité et le tarif, puis bloque la chambre. Aucune commission, aucun prépaiement en ligne.</p>
+      </details>
+      <details>
+        <summary>Le petit-déjeuner est-il compris ?</summary>
+        <p>Le petit-déjeuner est servi sur place chaque matin. Selon la formule réservée, il peut être inclus ou facturé à part : demandez-le au moment de la confirmation.</p>
+      </details>
+      <details>
+        <summary>Y a-t-il un parking ?</summary>
+        <p>Oui, un parking privé gratuit à l'entrée de l'hôtel.</p>
+      </details>
+      <details>
+        <summary>Le Wi-Fi est-il gratuit ?</summary>
+        <p>Oui, le Wi-Fi est gratuit dans les chambres et les espaces communs.</p>
+      </details>
+      <details>
+        <summary>Peut-on organiser un événement ?</summary>
+        <p>Oui. La salle accueille réceptions, séminaires et repas de famille. Envoyez la date, le nombre de personnes et le type de réception : vous recevez un devis avec menu et boissons.</p>
+      </details>
+      <details>
+        <summary>Y a-t-il une navette aéroport ?</summary>
+        <p>L'hôtel n'en propose pas. Un taxi depuis l'aéroport fait le trajet directement ; la réception peut en appeler un pour vous.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>AG HÔTEL</h4>
+        <p>Rue 822 Tiefo Amoro, Porte 576<br>1200 Logements, Ouagadougou, Burkina Faso</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+22657893442">+226 57 89 34 42</a></p>
+        <p><a href="https://wa.me/22657893442" target="_blank" rel="noopener">WhatsApp</a></p>
+      </div>
+      <div>
+        <h4>Le site</h4>
+        <p><a href="#chambres">Chambres</a></p>
+        <p><a href="#evenements">Événements</a></p>
+        <p><a href="#infos">Accès</a></p>
+      </div>
+    </div>
+    <p class="note">Maquette de démonstration réalisée pour AG Hôtel. Les photos appartiennent à l'établissement ; les tarifs et disponibilités doivent être confirmés par la réception avant publication.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn line" href="tel:+22657893442">Appeler</a>
+  <a class="btn blue" href="https://wa.me/22657893442?text=Bonjour%20AG%20H%C3%B4tel%2C%20je%20souhaite%20conna%C3%AEtre%20vos%20disponibilit%C3%A9s." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo en grand">
+  <button id="lbx" aria-label="Fermer">×</button>
+  <button class="nav prev" id="lbp" aria-label="Précédent">‹</button>
+  <img id="lbi" alt="">
+  <button class="nav next" id="lbn" aria-label="Suivant">›</button>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Hotel",
+  "name":"AG Hôtel",
+  "address":{"@type":"PostalAddress","streetAddress":"Rue 822 Tiefo Amoro, Porte 576","addressLocality":"Ouagadougou","addressCountry":"BF"},
+  "telephone":"+22657893442",
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"307"},
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"Wi-Fi gratuit","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Parking gratuit","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Restaurant","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Bar","value":true}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var phone = "22657893442";
+
+  // réservation
+  var inEl = document.getElementById('in'),
+      outEl = document.getElementById('out'),
+      paxEl = document.getElementById('pax'),
+      typeEl = document.getElementById('type'),
+      hint = document.getElementById('hint');
+
+  var today = new Date();
+  function iso(d){ return d.toISOString().slice(0,10); }
+  inEl.min = iso(today);
+  outEl.min = iso(today);
+
+  function nights(){
+    if(!inEl.value || !outEl.value) return 0;
+    var a = new Date(inEl.value), b = new Date(outEl.value);
+    return Math.round((b-a)/86400000);
+  }
+  function fr(d){
+    if(!d) return "…";
+    var p = d.split('-');
+    return p[2] + "/" + p[1] + "/" + p[0];
+  }
+  function refresh(){
+    var n = nights();
+    if(inEl.value && outEl.value && n <= 0){
+      hint.textContent = "La date de départ doit être après la date d'arrivée.";
+    } else if(n > 0){
+      hint.textContent = n + " nuit" + (n>1?"s":"") + " · " + paxEl.options[paxEl.selectedIndex].text + " · chambre " + typeEl.value.toLowerCase();
+    } else {
+      hint.textContent = "Le message part sur WhatsApp, déjà rédigé. Réponse de la réception pendant les heures d'ouverture.";
+    }
+  }
+  [inEl,outEl,paxEl,typeEl].forEach(function(el){ el.addEventListener('change', refresh); el.addEventListener('input', refresh); });
+
+  document.getElementById('go').addEventListener('click', function(){
+    var n = nights();
+    if(!inEl.value || !outEl.value || n <= 0){
+      hint.textContent = "Choisissez d'abord une date d'arrivée et une date de départ.";
+      if(!inEl.value){ inEl.focus(); } else { outEl.focus(); }
+      return;
+    }
+    var msg = "Bonjour AG Hôtel, je souhaite réserver du " + fr(inEl.value) + " au " + fr(outEl.value) +
+              " (" + n + " nuit" + (n>1?"s":"") + ") pour " + paxEl.value + " personne" + (paxEl.value>1?"s":"") +
+              ", chambre " + typeEl.value + ". Est-ce disponible, et quel est le tarif ? Merci.";
+    window.open("https://wa.me/" + phone + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+  });
+
+  // galerie : filtres
+  var chips = document.querySelectorAll('.chip'), figs = Array.prototype.slice.call(document.querySelectorAll('#gal figure'));
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      var f = c.dataset.f;
+      figs.forEach(function(fig){ fig.style.display = (f==='all' || fig.dataset.c===f) ? '' : 'none'; });
+      refreshLB();
+    });
+  });
+
+  // lightbox
+  var lb = document.getElementById('lb'), lbi = document.getElementById('lbi'), cur = 0;
+  function visible(){ return figs.filter(function(f){ return f.style.display !== 'none'; }); }
+  function refreshLB(){ /* recalcul à la volée */ }
+  function openAt(fig){
+    var v = visible(); cur = v.indexOf(fig);
+    if(cur < 0) cur = 0;
+    show();
+    lb.setAttribute('open','');
+    document.body.style.overflow = 'hidden';
+  }
+  function show(){
+    var v = visible(); if(!v.length) return;
+    var img = v[cur].querySelector('img');
+    lbi.src = img.getAttribute('src');
+    lbi.alt = img.getAttribute('alt') || '';
+  }
+  function close(){ lb.removeAttribute('open'); document.body.style.overflow = ''; }
+  figs.forEach(function(f){ f.addEventListener('click', function(){ openAt(f); }); });
+  document.getElementById('lbx').addEventListener('click', close);
+  lb.addEventListener('click', function(e){ if(e.target === lb) close(); });
+  document.getElementById('lbp').addEventListener('click', function(e){ e.stopPropagation(); var v = visible(); cur = (cur - 1 + v.length) % v.length; show(); });
+  document.getElementById('lbn').addEventListener('click', function(e){ e.stopPropagation(); var v = visible(); cur = (cur + 1) % v.length; show(); });
+  document.addEventListener('keydown', function(e){
+    if(!lb.hasAttribute('open')) return;
+    if(e.key === 'Escape') close();
+    if(e.key === 'ArrowLeft') document.getElementById('lbp').click();
+    if(e.key === 'ArrowRight') document.getElementById('lbn').click();
+  });
+
+  // apparition
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.12});
+    document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
